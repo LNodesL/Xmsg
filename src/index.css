@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 355 25% 97%;
+    --foreground: 355 90% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 355 90% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 355 90% 15%;
+
+    --primary: 355 75% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 140 60% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 355 20% 90%;
+    --muted-foreground: 355 30% 40%;
+
+    --accent: 140 50% 92%;
+    --accent-foreground: 140 90% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 355 20% 88%;
+    --input: 355 20% 88%;
+    --ring: 355 75% 45%;
+
+    --radius: 0.75rem;
+
+    --snow: 0 0% 100%;
+    --festive-red: 355 75% 45%;
+    --festive-green: 140 60% 35%;
+    --festive-gold: 45 100% 60%;
+    
+    --gradient-festive: linear-gradient(135deg, hsl(355 75% 45%) 0%, hsl(355 65% 55%) 100%);
+    --gradient-winter: linear-gradient(180deg, hsl(200 30% 95%) 0%, hsl(355 25% 97%) 100%);
+    
+    --shadow-festive: 0 10px 40px -10px hsl(355 75% 45% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background: linear-gradient(180deg, hsl(200 30% 95%) 0%, hsl(355 25% 97%) 100%);
+    min-height: 100vh;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient-festive {
+    background: linear-gradient(135deg, hsl(355 75% 45%) 0%, hsl(140 60% 35%) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
